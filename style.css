@@ -234,20 +234,13 @@ footer {
 }
 .btn-buy:hover { background: var(--teal); }
 
-.buy-links {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 0.75rem;
-}
-.buy-links .btn-buy { margin-top: 0; }
-.retailer-badge {
-  height: 36px;
+.penguin-icon {
+  height: 32px;
   width: auto;
-  display: block;
-  transition: opacity 0.2s;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5rem;
 }
-.retailer-badge:hover { opacity: 0.75; }
 
 /* ── EVENTS ── */
 .events-wrap {
